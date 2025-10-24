@@ -1,3 +1,7 @@
+Name: An Trinh
+Student ID: N01694520
+Lab 6: Redux-powered ToDo app
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
