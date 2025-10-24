@@ -21,6 +21,10 @@ const TodoListScreen = () => {
   const todos = useSelector(state => state.todos.items);
   const filter = useSelector(state => state.todos.filter);
   const [newTodoText, setNewTodoText] = useState('');
+
+  // Debug logging to check if component re-renders
+  console.log('🔄 TodoListScreen re-rendered');
+  console.log('📋 Current todos in component:', todos.map(t => `${t.id}: ${t.completed}`));
   // Filter todos based on current filter
   const filteredTodos = todos.filter(todo => {
     if (filter === 'active') return !todo.completed;
